@@ -1,7 +1,11 @@
 # void-harrier
 
+Spec-driven development experiment # 1
+
 A retro-neon **tunnel shooter** in the spirit of **Tempest** and **N2O**,
 built with Vue 3, Vite, and Three.js.
+
+
 
 See [`GAME_SPEC.md`](./GAME_SPEC.md) for the full design spec.
 
